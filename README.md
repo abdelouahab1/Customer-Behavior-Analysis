@@ -127,7 +127,9 @@ Use the Power BI dashboard to track these metrics over time.
 5. Run the queries in `sql/customer_shopping_behavior.sql` in MySQL Workbench (or any MySQL client).
 6. Open `dashboard/customer_behavior_dashboard_lv.pbix` in Power BI Desktop. If it asks for a data source, point it to your local `customer_behavior` database.
 
+## Skills Demonstrated
 
+Data cleaning and feature engineering (pandas) · Missing-value imputation · SQL analysis with CTEs, window functions, and subqueries · Customer segmentation · Dashboard design in Power BI · Data storytelling and business recommendations
 
 ## Author
 
